@@ -21,10 +21,10 @@
 * 如何替换默认控件实现
 
   调用ControlMappings.defaultControlMapping.reg方法
-```javascript
-import { ControlMappings, Switch } from 'yes-platform';
-ControlMappings.defaultControlMapping.reg('checkbox', Switch);
-```
+  ```javascript
+  import { ControlMappings, Switch } from 'yes-platform';
+  ControlMappings.defaultControlMapping.reg('checkbox', Switch);
+  ```
 * 如何向表单传入参数
 
 * 如何混合外部数据
