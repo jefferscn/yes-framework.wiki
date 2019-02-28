@@ -5,6 +5,7 @@
 
 * 如何引入图标
 
+  [链接](https://github.com/jefferscn/yes-framework.wiki.git)
 * 如何制作Tabs类型的导航
 
 * 如何扩展系统的函数
