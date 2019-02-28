@@ -19,6 +19,7 @@
 
   [[认证模块开发]]
 * 如何替换默认控件实现
+
   调用ControlMappings.defaultControlMapping.reg方法
 ```javascript
 import { ControlMappings, Switch } from 'yes-platform';
