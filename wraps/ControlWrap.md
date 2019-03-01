@@ -1,5 +1,5 @@
 # ControlWrap
-    这是不同控件的包装函数，用于文本，按钮等没有特别数据结构的控件
+    这是普通控件的包装函数，用于文本，按钮等没有特别数据结构的控件
 ## 使用方法
 ```javascript 
 import React, { PureComponent } from 'react';
