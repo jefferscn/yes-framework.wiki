@@ -65,6 +65,7 @@ return (<BaseComponent
     textLoading={this.state.textLoading}
     controlState={state}
     onChange={this.onChange}
+    uploadImage={this.uploadImage}
     onClick={this.onClick}
     caption={caption}
     displayValue={this.state.displayValue}
@@ -96,3 +97,7 @@ return (<BaseComponent
 * controlState
 
     当前控件的状态，包括enable,visible,value这些属性都可以通过这个属性进行获取，这个属性是一个ImmutableObject对象，无法直接使用一般的js语法进行读取，比如controlState['value'],这种语法是不行的，必须写成controlState.get('value')
+
+* uploadImage(file:Blob, name:String)
+
+    这个方法调用当前系统中的上传图片功能
