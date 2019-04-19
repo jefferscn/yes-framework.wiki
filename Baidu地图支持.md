@@ -1,6 +1,7 @@
 # 配置
 
-    如果需要支持Baidu地图，则需要在project.json中配置baidumap段，且其中必须配置ak这个属性，这个属性对应的是百度地图去[申请](http://lbsyun.baidu.com/apiconsole/key)
+    如果需要支持Baidu地图，则需要在project.json中配置baidumap段，且其中必须配置ak这个属性，
+    这个属性对应的是百度地图的Ak.
 
 ```javascript
 {
@@ -15,6 +16,7 @@
     "appName": "yesdemo"
 }
 ```
+[baidu地图ak申请](http://lbsyun.baidu.com/apiconsole/key)
 
 ## 控件
 
@@ -59,4 +61,5 @@
 
 ## 调动全局函数的方法
 
-    就是React使用Context的过程，只需要在控件中定义contextTypes,并且在其中申明需要使用的函数，就可以在控件代码作用域内，使用this.context.XXX来使用申明的函数,具体可以看到MapText控件的实现代码
+    就是React使用Context的过程，只需要在控件中定义contextTypes,并且在其中申明需要使用的函数，
+    就可以在控件代码作用域内，使用this.context.XXX来使用申明的函数,具体可以看到MapText控件的实现代码
