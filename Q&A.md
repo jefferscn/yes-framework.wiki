@@ -8,4 +8,8 @@
     3. 查看失败的日志
 
 ### 80端口被占用怎么办
-  修改全局变量[process.env.PORT](https://blog.csdn.net/u012971339/article/details/81876165)
+>修改全局变量[process.env.PORT](https://blog.csdn.net/u012971339/article/details/81876165)
+
+### 服务器访问出现Cross-Domain的错误
+>由于我们访问的页面是在本地的，但是业务服务器都部署在外网，必然会发生跨域请求，所以要求服务器必须支持跨域请求.
+>可以参考[这里](https://blog.csdn.net/jek123456/article/details/78489210)
