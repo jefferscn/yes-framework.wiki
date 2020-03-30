@@ -2,7 +2,8 @@
 ## 框架基础
   前台基于React,后台基于YIGO2.0.3以后的版本
 ## 工具
-* nodejs([nodejs官网](https://nodejs.org))
+* nodejs([nodejs官网](https://nodejs.org)),推荐10.16.3
+* npm,推荐6.9.0
 * git客户端([git](https://gitforwindows.org/))
 ## 使用
 * 下载本项目
