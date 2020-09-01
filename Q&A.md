@@ -22,3 +22,9 @@ import { injectServer } from 'yes-core'
 ...
 injectServer(serverPath);
 ```
+### 开发时候登录报未登录错误
+> 新版本的chrome增加了对cookie,SameSite属性的限制，需要调整Chrome的默认设置
+
+1. 在chrome的地址栏输入chrome://flags
+2. 在搜索栏输入SameSite
+3. "SameSite by default cookies"和"Cookies without SameSite must be secure"设置成disabled
