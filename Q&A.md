@@ -28,3 +28,6 @@ injectServer(serverPath);
 1. 在chrome的地址栏输入chrome://flags
 2. 在搜索栏输入SameSite
 3. "SameSite by default cookies"和"Cookies without SameSite must be secure"设置成disabled
+
+### 如何更新依赖库
+> 在项目目录下执行npm update yes-core yes-intf yes-comp-react-native-web
