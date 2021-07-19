@@ -31,5 +31,9 @@ injectServer(serverPath);
 2. 在搜索栏输入SameSite
 3. "SameSite by default cookies"和"Cookies without SameSite must be secure"设置成disabled
 
+> 如果chrome版本高于91，则还需要按照下面链接上的方式来处理
+
+ [chrome91](https://gadzan.com/chrome-edge-91hou)
+
 ### 如何更新依赖库
 > 在项目目录下执行npm update yes-core yes-intf yes-comp-react-native-web
